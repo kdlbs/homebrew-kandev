@@ -6,26 +6,26 @@ class Kandev < Formula
   desc "Manage tasks, orchestrate agents, review changes, and ship value"
   homepage "https://github.com/kdlbs/kandev"
   # Conditional asset names end in x64/arm64; without this, Homebrew uses version 64.
-  version "0.112.0"
+  version "0.113.0"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kdlbs/kandev/releases/download/v0.112.0/kandev-macos-arm64.tar.gz"
-      sha256 "51d953d771a64a8a276e3a4ed84c4d9de8199aec4fded76c03395fb693681030"
+      url "https://github.com/kdlbs/kandev/releases/download/v0.113.0/kandev-macos-arm64.tar.gz"
+      sha256 "761077eb7872acacc3c3add3bc5f28cac1bb434b549cebc5efe6ab089667e21c"
     else
-      url "https://github.com/kdlbs/kandev/releases/download/v0.112.0/kandev-macos-x64.tar.gz"
-      sha256 "910cb31794d7669ef0235e011b18ed9b5f7a319c4ad0baeefb546d0670e31c23"
+      url "https://github.com/kdlbs/kandev/releases/download/v0.113.0/kandev-macos-x64.tar.gz"
+      sha256 "bc2478721aeb04c3ad1378b2b82435952777631428e14bafd16f1bf0bb1a5049"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/kdlbs/kandev/releases/download/v0.112.0/kandev-linux-arm64.tar.gz"
-      sha256 "e93eadd7a67b511da83bf0f55f9042a6c143a4d9c6259841df599e210ec0ae62"
+      url "https://github.com/kdlbs/kandev/releases/download/v0.113.0/kandev-linux-arm64.tar.gz"
+      sha256 "4694f46b271554ed091e3be8e2432007a16b715a8eeb0f0b62ba472ac2be35ee"
     else
-      url "https://github.com/kdlbs/kandev/releases/download/v0.112.0/kandev-linux-x64.tar.gz"
-      sha256 "9d39e82ce52d2db9da5c40e7f7e650b9c4de1d2ddc5e43b039b8eabb6ef5438b"
+      url "https://github.com/kdlbs/kandev/releases/download/v0.113.0/kandev-linux-x64.tar.gz"
+      sha256 "68b57882cdd31fa3134f2514d2e7a1526efbef84c60f632b1a4b674393ea1718"
     end
   end
 
